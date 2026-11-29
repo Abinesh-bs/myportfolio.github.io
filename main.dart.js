@@ -37525,7 +37525,7 @@ o.push(new A.c2(165,g,new A.hJ(A.fR(A.c([new A.iL(l,k,B.az,g),B.wc,A.dN(j,g,new 
 if(b)return h
 return A.kw(A.c([A.u3(h,6),A.u3(this.Zk(),4)],q),B.an,B.bA,0)},
 Zk(){var s=null,r=new A.a7P(),q=A.c([new A.fo(6,B.eb,A.ag(140,B.ar.p()>>>16&255,B.ar.p()>>>8&255,B.ar.p()&255),B.j,80)],t.sq)
-return A.adR(new A.c2(420,480,A.n6(B.a4,A.c([new A.ot(A.hC(B.a4,A.aeu("assets/project_logo/profile.png",B.xF,250,250),B.bN,s,s,new A.d5(s,s,s,s,q,B.ia,B.ec),s,250,s,s,s,s,s,250),8,6,s),r.$6$left$s$top("Flutter","flutter.png",B.db,0,4,20),r.$6$right$s$top("iOS \xb7 Xcode","xcode.webp",B.h,0,5,115),r.$6$left$s$top("App Store","appstore.png",B.ar,0,6,210),r.$6$right$s$top("Supabase","supabase.png",B.db,0,5,305),r.$6$left$s$top("Play Store","playstore.png",B.ar,0,4,400)],t.D),B.c6),s),s,s)},
+return A.adR(new A.c2(420,480,A.n6(B.a4,A.c([new A.ot(A.hC(B.a4,A.aeu("assets/project_logo/profile_portfolio.png",B.xF,250,250),B.bN,s,s,new A.d5(s,s,s,s,q,B.ia,B.ec),s,250,s,s,s,s,s,250),8,6,s),r.$6$left$s$top("Flutter","flutter.png",B.db,0,4,20),r.$6$right$s$top("iOS \xb7 Xcode","xcode.webp",B.h,0,5,115),r.$6$left$s$top("App Store","appstore.png",B.ar,0,6,210),r.$6$right$s$top("Supabase","supabase.png",B.db,0,5,305),r.$6$left$s$top("Play Store","playstore.png",B.ar,0,4,400)],t.D),B.c6),s),s,s)},
 a1z(a){return new A.dy(new A.a7Z(),null)},
 Wm(){return new A.dy(new A.a7O(),null)},
 a0k(a,b){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=A.c(["All"],t.s),f=A.ao(t.N)
